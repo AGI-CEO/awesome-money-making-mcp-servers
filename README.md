@@ -159,6 +159,7 @@
 - [gambot-ai/gambot-mcp](https://github.com/gambot-ai/gambot-mcp) [![gambot-ai/gambot-mcp MCP server](https://glama.ai/mcp/servers/gambot-ai/gambot-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gambot-ai/gambot-mcp) 📇 ☁️ - Gambot WhatsApp Business API: send WhatsApp messages and templates, and manage CRM contacts, leads, cases, tasks, quotes, invoices, orders and campaigns.
 - [chatmaid/mcp](https://github.com/chatmaid/mcp) [![chatmaid/mcp MCP server](https://glama.ai/mcp/servers/chatmaid/mcp/badges/score.svg)](https://glama.ai/mcp/servers/chatmaid/mcp) 🎖️ 📇 ☁️ - Chatmaid WhatsApp API: send messages to contacts and groups, schedule one-time or recurring messages, and manage chat automations.
 - [Danielpeter-99/calcom-mcp](https://github.com/Danielpeter-99/calcom-mcp) 🐍 🏠 - Manage Cal.com event types, create bookings and access scheduling data.
+- [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) 🎖️ 📇 ☁️ - Qualify B2B prospects, review LinkedIn content and outreach, and track opportunities through close in a shared Lead Scorer workspace over OAuth.
 
 ---
 

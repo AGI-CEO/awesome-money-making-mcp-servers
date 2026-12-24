@@ -119,6 +119,7 @@
 - [scrape-badger/scrapebadger-mcp](https://github.com/scrape-badger/scrapebadger-mcp) 🐍 ☁️ - Access Twitter/X data, including user profiles, tweets, followers, trends, lists and communities, via the ScrapeBadger API.
 - [eat-pray-ai/yutu](https://github.com/eat-pray-ai/yutu) 🏎️ 🏠 🍎 🐧 🪟 - Automate YouTube operations, also available as a CLI.
 - [redditapis/redditapis-mcp](https://github.com/redditapis/redditapis-mcp) [![redditapis/redditapis-mcp MCP server](https://glama.ai/mcp/servers/redditapis/redditapis-mcp/badges/score.svg)](https://glama.ai/mcp/servers/redditapis/redditapis-mcp) 📇 ☁️ 🍎 🪟 🐧 - Real-time Reddit intelligence: search posts, analyze subreddits, inspect users and comments, monitor trends and track brand mentions.
+- [tokportal/tokportal-mcp](https://github.com/tokportal/tokportal-mcp) [![tokportal/tokportal-mcp MCP server](https://glama.ai/mcp/servers/tokportal/tokportal-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tokportal/tokportal-mcp) 🎖️ 📇 ☁️ - Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
 
 ### 1.4 Email Newsletter, Lifecycle & Broadcast Marketing
 - [damientilman/mailchimp-mcp-server](https://github.com/damientilman/mailchimp-mcp-server) [![mailchimp-mcp MCP server](https://glama.ai/mcp/servers/@damientilman/mailchimp-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@damientilman/mailchimp-mcp) 📇 ☁️ - Mailchimp Marketing API: audiences, members, tags, segments, campaigns, templates, automations and performance reports.
